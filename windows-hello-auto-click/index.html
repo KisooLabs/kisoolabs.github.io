@@ -56,6 +56,16 @@
     </section>
 
     <section>
+      <h2>Chrome password filling</h2>
+      <p class="note">With Chrome's <strong>Use Windows Hello when filling passwords</strong> on, Chrome
+        sometimes cancels its own request while the Windows prompt is still open. The prompt then accepts
+        your face and the password field stays empty. This is Chrome's behavior, and it happens with a
+        typed PIN too. Pick the saved account again, or turn that setting off; the
+        <a href="https://github.com/KisooLabs/windows-hello-auto-click#chrome-the-password-field-stays-empty-after-windows-hello-succeeds">README</a>
+        explains what each choice costs.</p>
+    </section>
+
+    <section>
       <h2>Administrator and SmartScreen</h2>
       <p class="note">It runs elevated because the credential dialog runs elevated, and because keeping
         the lock screen on Face means writing a value under <code>HKEY_LOCAL_MACHINE</code>. Setup can
